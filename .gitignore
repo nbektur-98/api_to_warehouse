@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+.vscode/
+.idea/
+credentials.json
+*.log
